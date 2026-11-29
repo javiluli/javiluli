@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![They can time travel](https://i.redd.it/rqxwdde3i04i1.png)
+![They will never see him coming.](https://i.redd.it/xjcwdgvcw94i1.png)
 
-<p align="right">DisplayName_isIndigo<i> - They can time travel</i> - </p>
+<p align="right">Hoppalaaa<i> - They will never see him coming.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 28 de noviembre, 07:35 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 29 de noviembre, 06:55 CET </p>
