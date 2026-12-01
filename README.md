@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Frollo is a very relatable villain; uncomfortably, yes, but relatable.](https://i.redd.it/x6oimcqpzk4i1.png)
+![We don't talk about it](https://i.redd.it/jqyqsecjas4i1.png)
 
-<p align="right">Apula20xp<i> - Frollo is a very relatable villain; uncomfortably, yes, but relatable.</i> - </p>
+<p align="right">XYZ0191<i> - We don't talk about it</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 30 de noviembre, 07:34 CET - Día de la Seguridad Informática 🛡️💻 </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 1 de diciembre, 15:38 CET - Día Mundial del SIDA 🩺🎗️ </p>
