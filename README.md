@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![We don't talk about it](https://i.redd.it/jqyqsecjas4i1.png)
+![Little known fact about a famous Olympian](https://i.redd.it/t2houc1jx15i1.png)
 
-<p align="right">XYZ0191<i> - We don't talk about it</i> - </p>
+<p align="right">Ok_Nectarine4768<i> - Little known fact about a famous Olympian</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 1 de diciembre, 15:38 CET - Día Mundial del SIDA 🩺🎗️ </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 2 de diciembre, 21:23 CET </p>
