@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Little known fact about a famous Olympian](https://i.redd.it/t2houc1jx15i1.png)
+![*my inner Sarah Connor intensifies*](https://i.redd.it/nt99lj2m3z4i1.png)
 
-<p align="right">Ok_Nectarine4768<i> - Little known fact about a famous Olympian</i> - </p>
+<p align="right">IAmAccutane<i> - *my inner Sarah Connor intensifies*</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 2 de diciembre, 21:23 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 3 de diciembre, 00:59 CET </p>
