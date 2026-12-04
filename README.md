@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![*my inner Sarah Connor intensifies*](https://i.redd.it/nt99lj2m3z4i1.png)
+![Noooo😭😭😭😭😭](https://i.redd.it/br0wzguaac5i1.png)
 
-<p align="right">IAmAccutane<i> - *my inner Sarah Connor intensifies*</i> - </p>
+<p align="right">efp_vols<i> - Noooo😭😭😭😭😭</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 3 de diciembre, 00:59 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 4 de diciembre, 14:24 CET </p>
