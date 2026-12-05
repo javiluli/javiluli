@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Noooo😭😭😭😭😭](https://i.redd.it/br0wzguaac5i1.png)
+![future looked grim for a minute](https://i.redd.it/gsn9a354mc5i1.gif)
 
-<p align="right">efp_vols<i> - Noooo😭😭😭😭😭</i> - </p>
+<p align="right">REAL__NOWHEREMAN<i> - future looked grim for a minute</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 4 de diciembre, 14:24 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 5 de diciembre, 07:21 CET </p>
