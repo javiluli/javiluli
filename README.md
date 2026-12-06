@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![future looked grim for a minute](https://i.redd.it/gsn9a354mc5i1.gif)
+![Happy 4th anniversary of the cylinder!](https://i.redd.it/7kn52jqzyq5i1.png)
 
-<p align="right">REAL__NOWHEREMAN<i> - future looked grim for a minute</i> - </p>
+<p align="right">OoofDragon_playZ<i> - Happy 4th anniversary of the cylinder!</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 5 de diciembre, 07:21 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 6 de diciembre, 07:05 CET </p>
