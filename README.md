@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![You either die a Villain, or you live long enough to see yourself become the Good Guy](https://i.redd.it/w44wen35sh5i1.png)
+![just wait a few extra weeks](https://i.redd.it/k7egy3qzh66i1.png)
 
-<p align="right">Thundergod250<i> - You either die a Villain, or you live long enough to see yourself become the Good Guy</i> - </p>
+<p align="right">echter_Hater<i> - just wait a few extra weeks</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 7 de diciembre, 07:34 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 8 de diciembre, 11:00 CET - Inmaculada Concepción 🌸🙏 </p>
