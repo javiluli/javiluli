@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![just wait a few extra weeks](https://i.redd.it/k7egy3qzh66i1.png)
+![Global version vs CN version](https://i.redd.it/kn0lto8z8l6i1.png)
 
-<p align="right">echter_Hater<i> - just wait a few extra weeks</i> - </p>
+<p align="right">Soft_Painter8769<i> - Global version vs CN version</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 8 de diciembre, 11:00 CET - Inmaculada Concepción 🌸🙏 </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 11 de diciembre, 14:54 CET </p>
