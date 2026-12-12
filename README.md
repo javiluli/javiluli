@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Global version vs CN version](https://i.redd.it/kn0lto8z8l6i1.png)
+![Like, I'm happy it's back, but fuck you still.](https://i.redd.it/jc6hgrfom07i1.png)
 
-<p align="right">Soft_Painter8769<i> - Global version vs CN version</i> - </p>
+<p align="right">W3TF00T<i> - Like, I'm happy it's back, but fuck you still.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 11 de diciembre, 14:54 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 12 de diciembre, 14:53 CET </p>
