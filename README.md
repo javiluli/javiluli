@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Like, I'm happy it's back, but fuck you still.](https://i.redd.it/jc6hgrfom07i1.png)
+![Laying down in bed afterwards is an incredible feeling](https://i.redd.it/0j9l27k0h57i1.gif)
 
-<p align="right">W3TF00T<i> - Like, I'm happy it's back, but fuck you still.</i> - </p>
+<p align="right">Hank_Mardukas1066<i> - Laying down in bed afterwards is an incredible feeling</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 12 de diciembre, 14:53 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 13 de diciembre, 12:56 CET </p>
