@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Laying down in bed afterwards is an incredible feeling](https://i.redd.it/0j9l27k0h57i1.gif)
+![Especially Japanese cars, they last forever](https://i.redd.it/tr95cn8wi57i1.png)
 
-<p align="right">Hank_Mardukas1066<i> - Laying down in bed afterwards is an incredible feeling</i> - </p>
+<p align="right">ravenlolanth<i> - Especially Japanese cars, they last forever</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 13 de diciembre, 12:56 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 14 de diciembre, 13:45 CET </p>
