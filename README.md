@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Especially Japanese cars, they last forever](https://i.redd.it/tr95cn8wi57i1.png)
+![Make that change](https://i.redd.it/nbgjjpyevh7i1.png)
 
-<p align="right">ravenlolanth<i> - Especially Japanese cars, they last forever</i> - </p>
+<p align="right">lynette9043<i> - Make that change</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 14 de diciembre, 13:45 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 15 de diciembre, 19:36 CET </p>
