@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Make that change](https://i.redd.it/nbgjjpyevh7i1.png)
+![This is what a family gathering for the Christmas holidays looks like.](https://i.redd.it/nh9v50alxp7i1.png)
 
-<p align="right">lynette9043<i> - Make that change</i> - </p>
+<p align="right">No-Obligation5549<i> - This is what a family gathering for the Christmas holidays looks like.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 15 de diciembre, 19:36 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 16 de diciembre, 12:10 CET </p>
