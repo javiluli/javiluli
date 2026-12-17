@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![This is what a family gathering for the Christmas holidays looks like.](https://i.redd.it/nh9v50alxp7i1.png)
+![In light of current events](https://i.redd.it/0g7iceurn18i1.png)
 
-<p align="right">No-Obligation5549<i> - This is what a family gathering for the Christmas holidays looks like.</i> - </p>
+<p align="right">Local_Neighborhood50<i> - In light of current events</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 16 de diciembre, 12:10 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 17 de diciembre, 05:51 CET </p>
