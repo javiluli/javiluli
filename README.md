@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![In light of current events](https://i.redd.it/0g7iceurn18i1.png)
+![I'm sure it will make no mistakes](https://i.redd.it/a1fykwv10w7i1.png)
 
-<p align="right">Local_Neighborhood50<i> - In light of current events</i> - </p>
+<p align="right">mau-meda<i> - I'm sure it will make no mistakes</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 17 de diciembre, 05:51 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 18 de diciembre, 05:12 CET </p>
