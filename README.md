@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![I'm sure it will make no mistakes](https://i.redd.it/a1fykwv10w7i1.png)
+![What a crazy world we live in](https://i.redd.it/u982u0493f8i1.png)
 
-<p align="right">mau-meda<i> - I'm sure it will make no mistakes</i> - </p>
+<p align="right">Infinite-One-716<i> - What a crazy world we live in</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 18 de diciembre, 05:12 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 19 de diciembre, 05:06 CET </p>
