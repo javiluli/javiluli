@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![What a crazy world we live in](https://i.redd.it/u982u0493f8i1.png)
+![Hairy situation](https://i.redd.it/4n2vn4l2lj8i1.png)
 
-<p align="right">Infinite-One-716<i> - What a crazy world we live in</i> - </p>
+<p align="right">JohnSkaoBoy<i> - Hairy situation</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 19 de diciembre, 05:06 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 20 de diciembre, 04:52 CET </p>
