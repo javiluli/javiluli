@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Hairy situation](https://i.redd.it/4n2vn4l2lj8i1.png)
+![Little academic joke for the christmas times](https://i.redd.it/ngmyigrc4p8i1.png)
 
-<p align="right">JohnSkaoBoy<i> - Hairy situation</i> - </p>
+<p align="right">Luky2056<i> - Little academic joke for the christmas times</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Domingo, 20 de diciembre, 04:52 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 21 de diciembre, 05:16 CET </p>
