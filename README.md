@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Little academic joke for the christmas times](https://i.redd.it/ngmyigrc4p8i1.png)
+![The winter is coming.](https://i.redd.it/8wdormdur09i1.png)
 
-<p align="right">Luky2056<i> - Little academic joke for the christmas times</i> - </p>
+<p align="right">RandomGuyYouMetHere<i> - The winter is coming.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Lunes, 21 de diciembre, 05:16 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 23 de diciembre, 05:58 CET </p>
