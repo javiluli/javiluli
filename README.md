@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![The winter is coming.](https://i.redd.it/8wdormdur09i1.png)
+![Take me back](https://i.redd.it/dvwe4sl1kd9i1.gif)
 
-<p align="right">RandomGuyYouMetHere<i> - The winter is coming.</i> - </p>
+<p align="right">KingofHearts399<i> - Take me back</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 23 de diciembre, 05:58 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 24 de diciembre, 06:05 CET </p>
