@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Take me back](https://i.redd.it/dvwe4sl1kd9i1.gif)
+![Merry Christmas everyone 🎄](https://i.redd.it/juwkvizvog9i1.png)
 
-<p align="right">KingofHearts399<i> - Take me back</i> - </p>
+<p align="right">optimusprimexrcb<i> - Merry Christmas everyone 🎄</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Jueves, 24 de diciembre, 06:05 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 25 de diciembre, 05:52 CET - Navidad 🎄✨ </p>
