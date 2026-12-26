@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Merry Christmas everyone 🎄](https://i.redd.it/juwkvizvog9i1.png)
+![Come here you little shit.](https://i.redd.it/vzg2rpdi5l9i1.gif)
 
-<p align="right">optimusprimexrcb<i> - Merry Christmas everyone 🎄</i> - </p>
+<p align="right">porkchop-sandwhiches<i> - Come here you little shit.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 25 de diciembre, 05:52 CET - Navidad 🎄✨ </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 26 de diciembre, 05:49 CET </p>
