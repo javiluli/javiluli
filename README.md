@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![Come here you little shit.](https://i.redd.it/vzg2rpdi5l9i1.gif)
+![The various senses of 'tank' in English](https://i.redd.it/428zxyi5aeai1.png)
 
-<p align="right">porkchop-sandwhiches<i> - Come here you little shit.</i> - </p>
+<p align="right">NostalDec<i> - The various senses of 'tank' in English</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 26 de diciembre, 05:49 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 29 de diciembre, 07:07 CET </p>
