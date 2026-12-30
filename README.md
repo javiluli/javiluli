@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![The various senses of 'tank' in English](https://i.redd.it/428zxyi5aeai1.png)
+![When you try to surprise her with flowers](https://i.redd.it/ib9bbk6q0eai1.png)
 
-<p align="right">NostalDec<i> - The various senses of 'tank' in English</i> - </p>
+<p align="right">External-March-7462<i> - When you try to surprise her with flowers</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Martes, 29 de diciembre, 07:07 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 30 de diciembre, 06:12 CET </p>
