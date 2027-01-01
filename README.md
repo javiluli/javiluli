@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![When you try to surprise her with flowers](https://i.redd.it/ib9bbk6q0eai1.png)
+![To the quiet victories.](https://i.redd.it/9vkicjo480bi1.gif)
 
-<p align="right">External-March-7462<i> - When you try to surprise her with flowers</i> - </p>
+<p align="right">jattplayas<i> - To the quiet victories.</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Miércoles, 30 de diciembre, 06:12 CET </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 1 de enero, 06:39 CET - Año Nuevo 🎉✨ </p>
