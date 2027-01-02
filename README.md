@@ -100,9 +100,9 @@
   <img src="./images/emojis/clown_face.png" alt="🤡" width="25" height="25" /> Un meme al día de Reddit
 </h2>
 
-![To the quiet victories.](https://i.redd.it/9vkicjo480bi1.gif)
+![When I have no one of my age](https://i.redd.it/nagojx8251bi1.gif)
 
-<p align="right">jattplayas<i> - To the quiet victories.</i> - </p>
+<p align="right">Exact_Specialist5858<i> - When I have no one of my age</i> - </p>
 
 </td>
 </tr> 
@@ -122,4 +122,4 @@
 </p>
 
 ---
-<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Viernes, 1 de enero, 06:39 CET - Año Nuevo 🎉✨ </p>
+<p align="center"> ¡Este archivo <i>README</i> se genera <b>cada día!</b> <br /> Última actualización: Sábado, 2 de enero, 06:02 CET </p>
